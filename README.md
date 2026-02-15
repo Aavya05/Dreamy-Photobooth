@@ -1,36 +1,136 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💜 Dreamy PhotoBooth
 
-## Getting Started
+A beautiful, interactive photo booth web application built with Next.js that lets you capture memories with customizable frames and stickers.
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-16.1.6-black)
+![React](https://img.shields.io/badge/React-19.2.3-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4-38bdf8)
 
+## ✨ Features
+
+- **Live Camera Feed**: Access your webcam to take photos in real-time
+- **4-Photo Sessions**: Capture 4 photos with a countdown timer between each shot
+- **9 Unique Frames**: Choose from various themed frames including:
+  - Lavender Doodle
+  - Bear Polaroid
+  - Film Vintage
+  - New Year Kawaii
+  - Sky Cloud
+  - Y2K Glitter
+  - Blue Stars
+  - Pink Hearts
+  - Panda Cute
+- **Draggable Stickers**: Add and position 10+ cute stickers on your photo strip
+- **Custom Captions**: Add personalized text to your photo strips
+- **High-Quality Export**: Download your creation as a PNG image
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 20.x or higher
+- npm, yarn, pnpm, or bun
+
+### Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <repository-url>
+cd lavender-booth
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Run the development server:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-## Learn More
+## 🎨 Usage
 
-To learn more about Next.js, take a look at the following resources:
+1. **Allow Camera Access**: Grant permission when prompted to use your webcam
+2. **Select a Frame**: Choose your favorite frame from the right panel
+3. **Start Session**: Click the "Start 💜" button to begin
+4. **Pose**: Get ready for 4 photos with a 3-second countdown between each
+5. **Customize**: Add stickers by clicking them, drag to reposition
+6. **Add Caption**: Type a custom message in the text field
+7. **Download**: Click "Download ✨" to save your photo strip
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🛠️ Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Framework**: [Next.js 16](https://nextjs.org/) with App Router
+- **UI Library**: [React 19](https://react.dev/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/)
+- **Image Export**: [html-to-image](https://github.com/bubkoo/html-to-image)
+- **Draggable Elements**: [react-rnd](https://github.com/bokuweb/react-rnd)
 
-## Deploy on Vercel
+## 📁 Project Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+lavender-booth/
+├── app/
+│   ├── layout.tsx          # Root layout
+│   ├── page.tsx            # Main page component
+│   └── globals.css         # Global styles
+├── components/
+│   ├── CameraView.tsx      # Webcam capture component
+│   ├── FrameSelector.tsx   # Frame selection UI
+│   ├── PhotoStrip.tsx      # Photo strip with stickers
+│   ├── TimerOverlay.tsx    # Countdown timer
+│   ├── StickerPanel.tsx    # Sticker selection
+│   └── BackgroundSelector.tsx
+├── lib/
+│   └── generateStrip.ts    # Photo strip generation logic
+├── public/
+│   ├── frames/             # Frame images
+│   ├── stickers/           # Sticker images
+│   └── backgrounds/        # Background images
+└── package.json
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🎯 Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm start` - Start production server
+- `npm run lint` - Run ESLint
+
+## 🌐 Browser Compatibility
+
+This application requires:
+- Modern browser with WebRTC support
+- Camera/webcam access
+- JavaScript enabled
+
+Tested on:
+- Chrome 90+
+- Firefox 88+
+- Safari 14+
+- Edge 90+
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+
+## 🙏 Acknowledgments
+
+- Frame and sticker assets from various sources
+- Inspired by classic photo booth experiences
+- Built with love and lavender vibes 💜
+
+## 📞 Support
+
+For issues or questions, please open an issue on the repository.
+
+---
+
+Made with 💜 by the Dreamy PhotoBooth team
+
